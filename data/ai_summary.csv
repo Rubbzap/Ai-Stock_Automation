@@ -1,7 +1,6 @@
 report_date,generated_at,provider,model,headline,market_tone,key_points,risks,actions,avg_regular_move_pct,avg_extended_move_pct,top_regular,bottom_regular,top_extended,bottom_extended
-2026-12-06,2026-12-06 17:03 +07,rule_based,fallback,2026-12-06: watchlist average regular move -4.91%; strongest regular mover SNDK +1.33%.,risk-off / mixed,"- Top regular movers: SNDK +1.33%, AAPL -0.28%, SPY -1.50%, GOOG -2.08%, JEPQ -2.11%.
-- Weakest regular movers: IREN -11.17%, ASTS -8.06%, AMD -8.01%, AVGO -7.82%, NVDA -7.81%.
-- Top extended-hours movers: AAPL -0.27%, SPY -0.66%, JEPQ -0.76%, QQQ -1.04%, GOOG -1.29%.
-- Average extended move is -1.92%.","- Extended-hours prices can be thin and may reverse during the next regular session.
-- Some symbols may have stale or missing extended-hours data depending on source coverage.","- Watch whether AAPL can hold gains at the next open.
-- Check news for IREN before treating the move as purely technical.",-4.91,-1.92,"SNDK +1.33%, AAPL -0.28%, SPY -1.50%, GOOG -2.08%, JEPQ -2.11%","IREN -11.17%, ASTS -8.06%, AMD -8.01%, AVGO -7.82%, NVDA -7.81%","AAPL -0.27%, SPY -0.66%, JEPQ -0.76%, QQQ -1.04%, GOOG -1.29%","SNDK -4.01%, NVDA -3.73%, DRAM -2.93%, IREN -2.90%, INTC -2.50%"
+2026-12-07,2026-12-07 18:11 +07,gemini,gemini-2.5-flash,สรุปภาวะหุ้นในWatchlist วันที่ 7 ธ.ค. 2026: ตลาดปรับตัวลดลงโดยรวม,เชิงลบ (Bearish),"- ราคาปิดปกติโดยเฉลี่ยปรับตัวลดลง 4.91%
+- การซื้อขายนอกเวลาทำการ (Extended) เฉลี่ยยังคงติดลบ 1.44%
+- กลุ่มเทคโนโลยีและหุ้นเติบโตสูง (เช่น IREN, ASTS, AMD, NVDA) เผชิญแรงเทขายรุนแรง","- ความผันผวนสูงในกลุ่มหุ้นเติบโตและเซมิคอนดักเตอร์
+- แรงกดดันต่อเนื่องในตลาดหลังจากช่วงเวลาทำการปกติ","- ติดตามความเคลื่อนไหวของราคาอย่างใกล้ชิด
+- บริหารความเสี่ยงและทบทวนขนาดของพอร์ตลงทุน",-4.91,-1.44,"SNDK +1.33%, AAPL -0.28%, SPY -1.50%, GOOG -2.08%, JEPQ -2.11%","IREN -11.17%, ASTS -8.06%, AMD -8.01%, AVGO -7.82%, NVDA -7.81%","GOOG +0.97%, ASML +0.55%, AAPL +0.36%, RKLB +0.02%, SPY -0.07%","SNDK -4.78%, MU -4.01%, NVDA -3.99%, DRAM -3.65%, AMD -2.55%"
