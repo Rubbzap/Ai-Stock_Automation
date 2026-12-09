@@ -1,9 +1,7 @@
 report_date,generated_at,provider,model,headline,market_tone,key_points,risks,actions,avg_regular_move_pct,avg_extended_move_pct,top_regular,bottom_regular,top_extended,bottom_extended
-2026-12-08,2026-12-08 19:57 +07,gemini,gemini-2.5-flash,สรุปภาพรวมตลาดหุ้นสหรัฐฯ: ตลาดปรับตัวลดลงในเวลาทำการ แต่มีแรงซื้อคืนในตลาดฟิวเจอร์ส,ระมัดระวัง (Cautious),"- ดัชนีหลักและหุ้นส่วนใหญ่ปรับตัวลดลงในการซื้อขายปกติ (เฉลี่ย -4.17%)
-- หุ้นกลุ่มเทคโนโลยีขนาดใหญ่บางตัว เช่น AAPL และ GOOG ยังคงทรงตัวในแดนบวกได้
-- หุ้นกลุ่มเทคโนโลยีและเซมิคอนดักเตอร์บางตัวเผชิญแรงขายหนัก เช่น TSLA, SNDK และ MU
-- ช่วงขยายเวลา (Extended) มีแรงซื้อกลับเข้ามาเฉลี่ย +1.38% นำโดยหุ้นกลุ่มชิปและพลังงาน","- ความผันผวนสูงในหุ้นกลุ่มเทคโนโลยีและชิป
-- แรงขายที่รุนแรงในหุ้นรายตัวบางสัดส่วน
-- ความแตกต่างระหว่างราคาในเวลาทำการและนอกเวลาทำการที่อาจสะท้อนความไม่แน่นอน","- ติดตามความเคลื่อนไหวของดัชนีหลักและกลุ่มเทคโนโลยีอย่างใกล้ชิด
-- ตรวจสอบระดับความเสี่ยงของพอร์ตลงทุนท่ามกลางความผันผวน
-- วิเคราะห์ปัจจัยพื้นฐานของหุ้นที่มีความผันผวนสูงก่อนตัดสินใจใดๆ",-4.17,1.38,"AAPL +1.04%, GOOG +0.79%, ASML +0.77%, SPY -0.95%, JEPQ -1.32%","SNDK -11.35%, TSLA -10.36%, IREN -8.36%, MU -6.73%, EOSE -6.51%","DRAM +2.78%, AMD +2.64%, EOSE +2.43%, IREN +2.18%, INTC +2.15%","TSLA -1.30%, AAPL -0.19%, SPY +0.43%, JEPQ +0.63%, QQQ +0.72%"
+2026-12-09,2026-12-09 21:28 +07,rule_based,fallback,2026-12-09: watchlist average regular move -0.12%; strongest regular mover RKLB +4.86%.,risk-off / mixed,"- Top regular movers: RKLB +4.86%, AAPL +1.31%, ASTS +1.08%, QQQ +0.86%, JEPQ +0.70%.
+- Weakest regular movers: EOSE -3.80%, AMD -2.27%, MU -1.91%, GOOG -1.38%, SNDK -1.35%.
+- Top extended-hours movers: RKLB +0.89%, GOOG +0.17%, NVDA +0.14%, MU +0.11%, AAPL -0.05%.
+- Average extended move is -0.48%.","- Extended-hours prices can be thin and may reverse during the next regular session.
+- Some symbols may have stale or missing extended-hours data depending on source coverage.","- Watch whether RKLB can hold gains at the next open.
+- Check news for EOSE before treating the move as purely technical.",-0.12,-0.48,"RKLB +4.86%, AAPL +1.31%, ASTS +1.08%, QQQ +0.86%, JEPQ +0.70%","EOSE -3.80%, AMD -2.27%, MU -1.91%, GOOG -1.38%, SNDK -1.35%","RKLB +0.89%, GOOG +0.17%, NVDA +0.14%, MU +0.11%, AAPL -0.05%","ASML -2.30%, SNDK -2.00%, TSLA -1.16%, INTC -1.03%, EOSE -0.66%"
