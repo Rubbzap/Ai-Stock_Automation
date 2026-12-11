@@ -1,7 +1,7 @@
 report_date,generated_at,provider,model,headline,market_tone,key_points,risks,actions,avg_regular_move_pct,avg_extended_move_pct,top_regular,bottom_regular,top_extended,bottom_extended
-2026-12-10,2026-12-10 23:34 +07,rule_based,fallback,2026-12-10: watchlist average regular move -2.44%; strongest regular mover AVGO +3.96%.,risk-off / mixed,"- Top regular movers: AVGO +3.96%, MU +0.98%, TSLA +0.83%, RKLB -1.10%, JEPQ -1.41%.
-- Weakest regular movers: EOSE -7.14%, ASTS -6.72%, INTC -4.76%, SNDK -4.46%, AMD -4.04%.
-- Top extended-hours movers: ASML +0.07%, INTC +0.02%, RKLB +0.00%, AAPL +0.00%, NVDA +0.00%.
-- Average extended move is +0.00%.","- Extended-hours prices can be thin and may reverse during the next regular session.
-- Some symbols may have stale or missing extended-hours data depending on source coverage.","- Watch whether ASML can hold gains at the next open.
-- Check news for EOSE before treating the move as purely technical.",-2.44,0.00,"AVGO +3.96%, MU +0.98%, TSLA +0.83%, RKLB -1.10%, JEPQ -1.41%","EOSE -7.14%, ASTS -6.72%, INTC -4.76%, SNDK -4.46%, AMD -4.04%","ASML +0.07%, INTC +0.02%, RKLB +0.00%, AAPL +0.00%, NVDA +0.00%","AMD -0.03%, AVGO -0.02%, RKLB +0.00%, AAPL +0.00%, NVDA +0.00%"
+2026-12-12,2026-12-12 00:49 +07,rule_based,fallback,2026-12-12: watchlist average regular move +0.76%; strongest regular mover AVGO +7.25%.,risk-on,"- Top regular movers: AVGO +7.25%, MU +7.21%, ASML +5.04%, AMD +3.66%, INTC +2.98%.
+- Weakest regular movers: IREN -9.54%, EOSE -4.27%, ASTS -3.05%, GOOG -1.48%, RKLB -0.78%.
+- Top extended-hours movers: AVGO +0.00%, RKLB +0.00%, AAPL +0.00%, NVDA +0.00%, TSLA +0.00%.
+- Average extended move is -0.00%.","- Extended-hours prices can be thin and may reverse during the next regular session.
+- Some symbols may have stale or missing extended-hours data depending on source coverage.","- Watch whether AVGO can hold gains at the next open.
+- Check news for IREN before treating the move as purely technical.",0.76,-0.00,"AVGO +7.25%, MU +7.21%, ASML +5.04%, AMD +3.66%, INTC +2.98%","IREN -9.54%, EOSE -4.27%, ASTS -3.05%, GOOG -1.48%, RKLB -0.78%","AVGO +0.00%, RKLB +0.00%, AAPL +0.00%, NVDA +0.00%, TSLA +0.00%","INTC -0.01%, AVGO +0.00%, RKLB +0.00%, AAPL +0.00%, NVDA +0.00%"
