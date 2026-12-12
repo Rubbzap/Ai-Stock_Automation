@@ -1,37 +1,37 @@
 # AI Summary - 2026-12-12
 
-Generated at 2026-12-12 00:49 +07 using `rule_based` / `fallback`.
+Generated at 2026-12-12 23:41 +07 using `gemini` / `gemini-2.5-flash`.
 
 ## Headline
 
-2026-12-12: watchlist average regular move +0.76%; strongest regular mover AVGO +7.25%.
+สรุปภาวะหุ้นในWatchlist วันที่ 12 ธันวาคม 2026
 
 ## Market Tone
 
-risk-on
+ตลาดโดยรวมเคลื่อนไหวในกรอบแคบ โดยกลุ่มเซมิคอนดักเตอร์และเทคโนโลยีปรับตัวขึ้นเด่น นำโดย AVGO, MU และ ASML ขณะที่หุ้นกลุ่มบล็อกเชนและพลังงานทางเลือกอย่าง IREN และ EOSE ปรับตัวลดลงแรงในภาคปกติ
 
 ## Key Points
 
-- Top regular movers: AVGO +7.25%, MU +7.21%, ASML +5.04%, AMD +3.66%, INTC +2.98%.
-- Weakest regular movers: IREN -9.54%, EOSE -4.27%, ASTS -3.05%, GOOG -1.48%, RKLB -0.78%.
-- Top extended-hours movers: AVGO +0.00%, RKLB +0.00%, AAPL +0.00%, NVDA +0.00%, TSLA +0.00%.
-- Average extended move is -0.00%.
+- หุ้นกลุ่มเซมิคอนดักเตอร์และฮาร์ดแวร์ปรับตัวขึ้นแข็งแกร่งในภาคปกติ นำโดย AVGO (+8.72%), MU (+6.62%) และ ASML (+5.30%)
+- หุ้นกลุ่มเทคโนโลยีบางตัวเผชิญแรงขายทำกำไร เช่น IREN (-12.23%) และ EOSE (-7.12%)
+- การเคลื่อนไหวในช่วง After Hours/Extended Hours โดยเฉลี่ยอยู่ที่ +0.62% สูงกว่าช่วงเวลาปกติเล็กน้อย
 
 ## Risks
 
-- Extended-hours prices can be thin and may reverse during the next regular session.
-- Some symbols may have stale or missing extended-hours data depending on source coverage.
+- ความผันผวนสูงในหุ้นกลุ่มคริปโต/ดาต้าเซ็นเตอร์ (IREN, EOSE) ที่มีการเหวี่ยงตัวรุนแรงทั้งในภาคปกติและนอกเวลาทำการ
+- ความเสี่ยงจากการย่อตัวของหุ้นขนาดใหญ่บางตัว เช่น GOOG ที่ปรับตัวลดลงในภาคปกติ
 
 ## Actions To Watch
 
-- Watch whether AVGO can hold gains at the next open.
-- Check news for IREN before treating the move as purely technical.
+- ติดตามความเคลื่อนไหวของราคาหุ้นกลุ่มเซมิคอนดักเตอร์ที่กำลังปรับตัวขึ้น
+- ระมัดระวังความผันผวนของหุ้นที่มีการเปลี่ยนแปลงราคาในกรอบกว้าง
+- ตรวจสอบระดับวอลุ่มและการตั้งรับของแนวรับสำคัญสำหรับหุ้นที่ปรับตัวลงแรง
 
 ## Metrics
 
-- Average regular move: +0.76%
-- Average extended move: -0.00%
-- Top regular: AVGO +7.25%, MU +7.21%, ASML +5.04%, AMD +3.66%, INTC +2.98%
-- Bottom regular: IREN -9.54%, EOSE -4.27%, ASTS -3.05%, GOOG -1.48%, RKLB -0.78%
-- Top extended: AVGO +0.00%, RKLB +0.00%, AAPL +0.00%, NVDA +0.00%, TSLA +0.00%
-- Bottom extended: INTC -0.01%, AVGO +0.00%, RKLB +0.00%, AAPL +0.00%, NVDA +0.00%
+- Average regular move: +0.34%
+- Average extended move: +0.62%
+- Top regular: AVGO +8.72%, MU +6.62%, ASML +5.30%, AMD +3.15%, INTC +2.57%
+- Bottom regular: IREN -12.23%, EOSE -7.12%, ASTS -4.09%, RKLB -1.46%, GOOG -1.32%
+- Top extended: EOSE +1.92%, IREN +1.66%, MU +1.10%, SNDK +0.77%, RKLB +0.69%
+- Bottom extended: ASML +0.08%, JEPQ +0.21%, AAPL +0.24%, INTC +0.27%, QQQ +0.30%
