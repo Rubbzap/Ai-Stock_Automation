@@ -33,12 +33,12 @@
     
     <rect x="70" y="142" width="255" height="118" rx="22" fill="#071B36" stroke="#48E0FF" stroke-width="3"/>
     <text x="92" y="180" font-size="18" font-weight="800" fill="#A7E8FF">Average regular move</text>
-    <text x="92" y="228" font-size="38" font-weight="950" fill="#FFFFFF">-0.44%</text>
+    <text x="92" y="228" font-size="38" font-weight="950" fill="#FFFFFF">-1.99%</text>
     
     
     <rect x="350" y="142" width="255" height="118" rx="22" fill="#071B36" stroke="#9BFF6A" stroke-width="3"/>
     <text x="372" y="180" font-size="18" font-weight="800" fill="#A7E8FF">Average extended move</text>
-    <text x="372" y="228" font-size="38" font-weight="950" fill="#FFFFFF">+0.21%</text>
+    <text x="372" y="228" font-size="38" font-weight="950" fill="#FFFFFF">+2.21%</text>
     
     
     <rect x="630" y="142" width="255" height="118" rx="22" fill="#071B36" stroke="#FFD84D" stroke-width="3"/>
@@ -58,12 +58,12 @@
     <rect x="72" y="292" width="756" height="70" rx="24" fill="rgba(5,18,46,0.72)"/>
     <text x="98" y="337" font-size="32" font-weight="900" fill="#FFFFFF">AI MARKET BRIEF</text>
     
-    <text x="105" y="390" font-size="29" font-weight="900" fill="#FFFFFF">2026-12-16: watchlist average regular move -0.44%;</text>
-<text x="105" y="428" font-size="29" font-weight="900" fill="#FFFFFF">strongest regular mover EOSE +4.70%.</text>
-    <text x="105" y="465" font-size="22" font-weight="650" fill="#DDFBFF">• Top regular movers: EOSE +4.70%, IREN +2.60%, AMD +1.78%, TSLA +1.00%, AVGO +0.53%.</text>
-<text x="105" y="499" font-size="22" font-weight="650" fill="#DDFBFF">• Weakest regular movers: SNDK -4.58%, NVDA -3.56%, DRAM -2.26%, ASTS -1.92%, GOOG -1.57%.</text>
-<text x="105" y="533" font-size="22" font-weight="650" fill="#DDFBFF">• Top extended-hours movers: MU +1.04%, IREN +0.68%, AVGO +0.50%, DRAM +0.39%, INTC +0.30%.</text>
-<text x="105" y="567" font-size="22" font-weight="650" fill="#DDFBFF">• Average extended move is +0.21%.</text>
+    <text x="105" y="390" font-size="29" font-weight="900" fill="#FFFFFF">2026-12-16: watchlist average regular move -1.99%;</text>
+<text x="105" y="428" font-size="29" font-weight="900" fill="#FFFFFF">strongest regular mover TSLA +3.84%.</text>
+    <text x="105" y="465" font-size="22" font-weight="650" fill="#DDFBFF">• Top regular movers: TSLA +3.84%, RKLB +1.93%, SNDK +0.71%, GOOG -0.66%, AVGO -0.76%.</text>
+<text x="105" y="499" font-size="22" font-weight="650" fill="#DDFBFF">• Weakest regular movers: EOSE -10.34%, INTC -5.11%, IREN -4.31%, ASML -3.16%, NVDA -3.07%.</text>
+<text x="105" y="533" font-size="22" font-weight="650" fill="#DDFBFF">• Top extended-hours movers: AMD +8.74%, EOSE +8.55%, IREN +7.89%, MU +5.21%, ASML +4.07%.</text>
+<text x="105" y="567" font-size="22" font-weight="650" fill="#DDFBFF">• Average extended move is +2.21%.</text>
 
     
     <rect x="860" y="290" width="510" height="300" rx="26" fill="url(#panelGrad)" stroke="#9BFF6A" stroke-width="4"/>
@@ -71,30 +71,30 @@
     <text x="888" y="337" font-size="32" font-weight="900" fill="#FFFFFF">TOP MOVERS</text>
     
     <text x="895" y="392" font-size="26" font-weight="900" fill="#FFFFFF">Regular session leaders</text>
-<text x="895" y="437.2" font-size="20" font-weight="800" fill="#D9F7FF">EOSE</text>
+<text x="895" y="437.2" font-size="20" font-weight="800" fill="#D9F7FF">TSLA</text>
 <rect x="967" y="434.0" width="310" height="4.666666666666667" rx="10" fill="#123B63" opacity="0.75"/>
 <rect x="967" y="434.0" width="310.0" height="4.666666666666667" rx="10" fill="#39F59B"/>
-<text x="1287" y="437.2" text-anchor="end" font-size="19" font-weight="800" fill="#FFFFFF">+4.70%</text>
-<text x="895" y="455.8" font-size="20" font-weight="800" fill="#D9F7FF">IREN</text>
+<text x="1287" y="437.2" text-anchor="end" font-size="19" font-weight="800" fill="#FFFFFF">+3.84%</text>
+<text x="895" y="455.8" font-size="20" font-weight="800" fill="#D9F7FF">RKLB</text>
 <rect x="967" y="452.6666666666667" width="310" height="4.666666666666667" rx="10" fill="#123B63" opacity="0.75"/>
-<rect x="967" y="452.6666666666667" width="171.5" height="4.666666666666667" rx="10" fill="#39F59B"/>
-<text x="1287" y="455.8" text-anchor="end" font-size="19" font-weight="800" fill="#FFFFFF">+2.60%</text>
-<text x="895" y="474.5" font-size="20" font-weight="800" fill="#D9F7FF">AMD</text>
+<rect x="967" y="452.6666666666667" width="155.8" height="4.666666666666667" rx="10" fill="#39F59B"/>
+<text x="1287" y="455.8" text-anchor="end" font-size="19" font-weight="800" fill="#FFFFFF">+1.93%</text>
+<text x="895" y="474.5" font-size="20" font-weight="800" fill="#D9F7FF">SNDK</text>
 <rect x="967" y="471.3333333333333" width="310" height="4.666666666666667" rx="10" fill="#123B63" opacity="0.75"/>
-<rect x="967" y="471.3333333333333" width="117.4" height="4.666666666666667" rx="10" fill="#39F59B"/>
-<text x="1287" y="474.5" text-anchor="end" font-size="19" font-weight="800" fill="#FFFFFF">+1.78%</text>
-<text x="895" y="493.2" font-size="20" font-weight="800" fill="#D9F7FF">TSLA</text>
+<rect x="967" y="471.3333333333333" width="57.3" height="4.666666666666667" rx="10" fill="#39F59B"/>
+<text x="1287" y="474.5" text-anchor="end" font-size="19" font-weight="800" fill="#FFFFFF">+0.71%</text>
+<text x="895" y="493.2" font-size="20" font-weight="800" fill="#D9F7FF">GOOG</text>
 <rect x="967" y="490.0" width="310" height="4.666666666666667" rx="10" fill="#123B63" opacity="0.75"/>
-<rect x="967" y="490.0" width="66.0" height="4.666666666666667" rx="10" fill="#39F59B"/>
-<text x="1287" y="493.2" text-anchor="end" font-size="19" font-weight="800" fill="#FFFFFF">+1.00%</text>
+<rect x="967" y="490.0" width="53.3" height="4.666666666666667" rx="10" fill="#39F59B"/>
+<text x="1287" y="493.2" text-anchor="end" font-size="19" font-weight="800" fill="#FFFFFF">-0.66%</text>
 <text x="895" y="511.8" font-size="20" font-weight="800" fill="#D9F7FF">AVGO</text>
 <rect x="967" y="508.6666666666667" width="310" height="4.666666666666667" rx="10" fill="#123B63" opacity="0.75"/>
-<rect x="967" y="508.6666666666667" width="35.0" height="4.666666666666667" rx="10" fill="#39F59B"/>
-<text x="1287" y="511.8" text-anchor="end" font-size="19" font-weight="800" fill="#FFFFFF">+0.53%</text>
-<text x="895" y="530.5" font-size="20" font-weight="800" fill="#D9F7FF">MU</text>
+<rect x="967" y="508.6666666666667" width="61.4" height="4.666666666666667" rx="10" fill="#39F59B"/>
+<text x="1287" y="511.8" text-anchor="end" font-size="19" font-weight="800" fill="#FFFFFF">-0.76%</text>
+<text x="895" y="530.5" font-size="20" font-weight="800" fill="#D9F7FF">SPY</text>
 <rect x="967" y="527.3333333333334" width="310" height="4.666666666666667" rx="10" fill="#123B63" opacity="0.75"/>
-<rect x="967" y="527.3333333333334" width="32.3" height="4.666666666666667" rx="10" fill="#39F59B"/>
-<text x="1287" y="530.5" text-anchor="end" font-size="19" font-weight="800" fill="#FFFFFF">+0.49%</text>
+<rect x="967" y="527.3333333333334" width="89.6" height="4.666666666666667" rx="10" fill="#39F59B"/>
+<text x="1287" y="530.5" text-anchor="end" font-size="19" font-weight="800" fill="#FFFFFF">-1.11%</text>
 
     
     <rect x="70" y="630" width="625" height="210" rx="26" fill="url(#panelGrad)" stroke="#FFCE4D" stroke-width="4"/>
@@ -109,13 +109,13 @@
     <rect x="727" y="632" width="641" height="70" rx="24" fill="rgba(5,18,46,0.72)"/>
     <text x="753" y="677" font-size="32" font-weight="900" fill="#FFFFFF">WATCH NEXT</text>
     
-    <text x="760" y="725" font-size="21" font-weight="650" fill="#FFE4EF">• Watch whether MU can hold gains at the next open.</text>
-<text x="760" y="759" font-size="21" font-weight="650" fill="#FFE4EF">• Check news for SNDK before treating the move as purely technical.</text>
+    <text x="760" y="725" font-size="21" font-weight="650" fill="#FFE4EF">• Watch whether AMD can hold gains at the next open.</text>
+<text x="760" y="759" font-size="21" font-weight="650" fill="#FFE4EF">• Check news for EOSE before treating the move as purely technical.</text>
   </g>
 
   <g filter="url(#shadow)">
     <rect x="70" y="198" width="1300" height="58" rx="18" fill="#03172E" opacity="0.72" stroke="#49E0FF" stroke-width="2"/>
-    <text x="105" y="236" font-size="24" font-weight="850" fill="#EAFBFF">Weakest: SNDK -4.58%, NVDA -3.56%, DRAM -2.26%, ASTS -1.92%, GOOG -1.57%</text>
-    <text x="930" y="236" font-size="24" font-weight="850" fill="#EAFBFF">Extended: MU +1.04%, IREN +0.68%, AVGO +0.50%</text>
+    <text x="105" y="236" font-size="24" font-weight="850" fill="#EAFBFF">Weakest: EOSE -10.34%, INTC -5.11%, IREN -4.31%, ASML -3.16%, NVDA -3.07%</text>
+    <text x="930" y="236" font-size="24" font-weight="850" fill="#EAFBFF">Extended: AMD +8.74%, EOSE +8.55%, IREN +7.89%</text>
   </g>
 </svg>
