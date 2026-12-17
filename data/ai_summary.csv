@@ -1,7 +1,7 @@
 report_date,generated_at,provider,model,headline,market_tone,key_points,risks,actions,avg_regular_move_pct,avg_extended_move_pct,top_regular,bottom_regular,top_extended,bottom_extended
-2026-12-16,2026-12-16 20:17 +07,rule_based,fallback,2026-12-16: watchlist average regular move -1.99%; strongest regular mover TSLA +3.84%.,risk-off / mixed,"- Top regular movers: TSLA +3.84%, RKLB +1.93%, SNDK +0.71%, GOOG -0.66%, AVGO -0.76%.
-- Weakest regular movers: EOSE -10.34%, INTC -5.11%, IREN -4.31%, ASML -3.16%, NVDA -3.07%.
-- Top extended-hours movers: AMD +8.74%, EOSE +8.55%, IREN +7.89%, MU +5.21%, ASML +4.07%.
-- Average extended move is +2.21%.","- Extended-hours prices can be thin and may reverse during the next regular session.
-- Some symbols may have stale or missing extended-hours data depending on source coverage.","- Watch whether AMD can hold gains at the next open.
-- Check news for EOSE before treating the move as purely technical.",-1.99,2.21,"TSLA +3.84%, RKLB +1.93%, SNDK +0.71%, GOOG -0.66%, AVGO -0.76%","EOSE -10.34%, INTC -5.11%, IREN -4.31%, ASML -3.16%, NVDA -3.07%","AMD +8.74%, EOSE +8.55%, IREN +7.89%, MU +5.21%, ASML +4.07%","NVDA -1.94%, AAPL -1.41%, GOOG -1.03%, SPY -0.77%, SNDK -0.58%"
+2026-12-17,2026-12-17 15:12 +07,gemini,gemini-2.5-flash,สรุปภาวะหุ้นไทย-ต่างประเทศ: หุ้นกลุ่มเซมิคอนดักเตอร์และชิปปรับตัวขึ้นโดดเด่น,เชิงบวก โดยเฉพาะหุ้นกลุ่มเทคโนโลยีและหน่วยความจำ,"- ราคาเฉลี่ยในเวลาทำการปรับตัวขึ้น 3.14%
+- SNDK, AMD และ MU นำกลุ่มหุ้นที่ปรับตัวขึ้นสูงสุดในเวลาทำการ
+- RKLB ปรับตัวลดลงมากที่สุดในเวลาทำการ 5.66%
+- ตลาดขยายเวลาซื้อขายมีความเคลื่อนไหวเชิงบวกเล็กน้อยเฉลี่ย 0.47%","- ความผันผวนสูงในหุ้นรายตัวบางกลุ่ม เช่น RKLB
+- ความเสี่ยงจากการย่อตัวหลังการปรับขึ้นแรงในกลุ่มเซมิคอนดักเตอร์","- ติดตามความเคลื่อนไหวของกลุ่มเทคโนโลยีและเซมิคอนดักเตอร์อย่างใกล้ชิด
+- ตรวจสอบระดับความเสี่ยงของพอร์ตลงทุนให้สอดคล้องกับความผันผวนของตลาด",3.14,0.47,"SNDK +11.87%, AMD +9.30%, MU +7.87%, DRAM +7.53%, INTC +4.54%","RKLB -5.66%, TSLA -0.72%, AAPL -0.34%, ASTS +0.17%, SPY +1.10%","NVDA +1.22%, ASTS +1.17%, AVGO +1.09%, MU +1.00%, SNDK +0.80%","EOSE -0.69%, RKLB -0.19%, AAPL +0.10%, ASML +0.12%, SPY +0.17%"
