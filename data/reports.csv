@@ -4138,3 +4138,21 @@ report_date,ticker,name,regular_close,regular_note,extended_price,extended_note,
 2026-12-29,DRAM,Roundhill Memory ETF,39.97,39.97 USD,40.16,40.16 USD,-0.99,0.48,2026-12-29 04:15 EST,https://finance.yahoo.com/quote/DRAM/,2026-12-29-stock-brief.md
 2026-12-29,AMD,"Advanced Micro Devices, Inc.",484.13,484.13 USD,483.12,483.12 USD,0.63,-0.21,2026-12-29 04:15 EST,https://finance.yahoo.com/quote/AMD/,2026-12-29-stock-brief.md
 2026-12-29,ASML,ASML Holding N.V. - New York Re,1402.11,"1,402.11 USD",1393.30,"1,393.30 USD",4.28,-0.63,2026-12-29 04:10 EST,https://finance.yahoo.com/quote/ASML/,2026-12-29-stock-brief.md
+2026-12-30,INTC,Intel Corporation,57.50,57.50 USD,57.85,57.85 USD,-1.61,0.61,2026-12-30 04:04 EST,https://finance.yahoo.com/quote/INTC/,2026-12-30-stock-brief.md
+2026-12-30,AVGO,Broadcom Inc.,397.98,397.98 USD,401.42,401.42 USD,-1.52,0.86,2026-12-30 04:05 EST,https://finance.yahoo.com/quote/AVGO/,2026-12-30-stock-brief.md
+2026-12-30,RKLB,Rocket Lab Corporation,53.67,53.67 USD,53.84,53.84 USD,-0.99,0.32,2026-12-30 04:04 EST,https://finance.yahoo.com/quote/RKLB/,2026-12-30-stock-brief.md
+2026-12-30,AAPL,Apple Inc.,343.40,343.40 USD,343.39,343.39 USD,-0.10,-0.00,2026-12-29 19:55 EST,https://finance.yahoo.com/quote/AAPL/,2026-12-30-stock-brief.md
+2026-12-30,NVDA,NVIDIA Corporation,140.11,140.11 USD,140.37,140.37 USD,-1.23,0.19,2026-12-30 04:05 EST,https://finance.yahoo.com/quote/NVDA/,2026-12-30-stock-brief.md
+2026-12-30,TSLA,"Tesla, Inc.",384.24,384.24 USD,385.32,385.32 USD,-0.41,0.28,2026-12-30 04:05 EST,https://finance.yahoo.com/quote/TSLA/,2026-12-30-stock-brief.md
+2026-12-30,SNDK,Sandisk Corporation,86.52,86.52 USD,87.54,87.54 USD,-1.35,1.18,2026-12-30 04:05 EST,https://finance.yahoo.com/quote/SNDK/,2026-12-30-stock-brief.md
+2026-12-30,QQQ,"Invesco QQQ Trust, Series 1",674.72,674.72 USD,676.43,676.43 USD,-0.58,0.25,2026-12-30 04:05 EST,https://finance.yahoo.com/quote/QQQ/,2026-12-30-stock-brief.md
+2026-12-30,SPY,State Street SPDR S&P 500 ETF T,736.27,736.27 USD,736.56,736.56 USD,-0.31,0.04,2026-12-30 04:04 EST,https://finance.yahoo.com/quote/SPY/,2026-12-30-stock-brief.md
+2026-12-30,JEPQ,JPMorgan Nasdaq Equity Premium,55.42,55.42 USD,55.47,55.47 USD,-0.29,0.08,2026-12-29 19:55 EST,https://finance.yahoo.com/quote/JEPQ/,2026-12-30-stock-brief.md
+2026-12-30,ASTS,"AST SpaceMobile, Inc.",26.47,26.47 USD,26.46,26.46 USD,-0.11,-0.04,2026-12-30 04:03 EST,https://finance.yahoo.com/quote/ASTS/,2026-12-30-stock-brief.md
+2026-12-30,MU,"Micron Technology, Inc.",712.35,712.35 USD,714.76,714.76 USD,-4.54,0.34,2026-12-30 04:05 EST,https://finance.yahoo.com/quote/MU/,2026-12-30-stock-brief.md
+2026-12-30,IREN,IREN LIMITED,14.12,14.12 USD,14.20,14.20 USD,1.07,0.57,2026-12-30 04:05 EST,https://finance.yahoo.com/quote/IREN/,2026-12-30-stock-brief.md
+2026-12-30,EOSE,"Eos Energy Enterprises, Inc.",1.78,1.78 USD,1.80,1.80 USD,-1.66,1.12,2026-12-30 04:05 EST,https://finance.yahoo.com/quote/EOSE/,2026-12-30-stock-brief.md
+2026-12-30,GOOG,Alphabet Inc.,281.75,281.75 USD,280.65,280.65 USD,-1.40,-0.39,2026-12-30 04:01 EST,https://finance.yahoo.com/quote/GOOG/,2026-12-30-stock-brief.md
+2026-12-30,DRAM,Roundhill Memory ETF,38.97,38.97 USD,38.57,38.57 USD,-2.50,-1.03,2026-12-30 04:05 EST,https://finance.yahoo.com/quote/DRAM/,2026-12-30-stock-brief.md
+2026-12-30,AMD,"Advanced Micro Devices, Inc.",476.95,476.95 USD,479.85,479.85 USD,-1.48,0.61,2026-12-30 04:05 EST,https://finance.yahoo.com/quote/AMD/,2026-12-30-stock-brief.md
+2026-12-30,ASML,ASML Holding N.V. - New York Re,1375.28,"1,375.28 USD",1375.60,"1,375.60 USD",-1.91,0.02,2026-12-29 19:50 EST,https://finance.yahoo.com/quote/ASML/,2026-12-30-stock-brief.md
