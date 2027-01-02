@@ -1,7 +1,9 @@
 report_date,generated_at,provider,model,headline,market_tone,key_points,risks,actions,avg_regular_move_pct,avg_extended_move_pct,top_regular,bottom_regular,top_extended,bottom_extended
-2027-01-01,2027-01-01 16:28 +07,rule_based,fallback,2027-01-01: watchlist average regular move -1.61%; strongest regular mover TSLA +0.63%.,risk-off / mixed,"- Top regular movers: TSLA +0.63%, GOOG -0.26%, AAPL -0.78%, SPY -0.85%, DRAM -0.98%.
-- Weakest regular movers: EOSE -4.19%, IREN -3.14%, RKLB -2.82%, MU -2.61%, SNDK -2.08%.
-- Top extended-hours movers: ASML +0.11%, AVGO +0.06%, QQQ -0.08%, AAPL -0.09%, TSLA -0.10%.
-- Average extended move is -0.32%.","- Extended-hours prices can be thin and may reverse during the next regular session.
-- Some symbols may have stale or missing extended-hours data depending on source coverage.","- Watch whether ASML can hold gains at the next open.
-- Check news for EOSE before treating the move as purely technical.",-1.61,-0.32,"TSLA +0.63%, GOOG -0.26%, AAPL -0.78%, SPY -0.85%, DRAM -0.98%","EOSE -4.19%, IREN -3.14%, RKLB -2.82%, MU -2.61%, SNDK -2.08%","ASML +0.11%, AVGO +0.06%, QQQ -0.08%, AAPL -0.09%, TSLA -0.10%","EOSE -0.99%, IREN -0.71%, ASTS -0.68%, MU -0.65%, INTC -0.58%"
+2027-01-02,2027-01-02 15:53 +07,gemini,gemini-2.5-flash,สรุปภาวะหุ้นใน Watchlist ประจำวันที่ 2 มกราคม 2027,ตลาดอยู่ใน ภาวะปรับตัวลดลง (Bearish) ทั้งในเวลาทำการและนอกเวลาทำการ,"- ราคาเฉลี่ยในเวลาทำการปรับตัวลดลง 1.61%
+- ราคาเฉลี่ยช่วงนอกเวลาทำการปรับตัวลดลงต่ออีก 0.32%
+- TSLA เป็นหุ้นเพียงตัวเดียวในกลุ่มหลักที่ยังคงบวกในเวลาทำการ (+0.63%)
+- กลุ่มหุ้นเติบโตและหุ้นเทคโนโลยีขนาดเล็กเผชิญแรงเทขายค่อนข้างมาก","- แรงขายกดดันต่อเนื่องจากเวลาทำการสู่นอกเวลาทำการ
+- หุ้นกลุ่มเทคโนโลยีและเซมิคอนดักเตอร์ (เช่น EOSE, IREN, MU) ปรับตัวลงเด่นชัด
+- ดัชนีหลักอย่าง SPY และ QQQ ปรับตัวลดลงสะท้อนภาพรวมตลาดที่เป็นลบ","- ติดตามระดับแนวรับสำคัญของดัชนีและหุ้นรายตัว
+- ระมัดระวังความผันผวนของหุ้นกลุ่มเทคโนโลยี
+- ตรวจสอบสถานะพอร์ตและทบทวนแผนบริหารความเสี่ยง",-1.61,-0.32,"TSLA +0.63%, GOOG -0.26%, AAPL -0.78%, SPY -0.85%, DRAM -0.98%","EOSE -4.19%, IREN -3.14%, RKLB -2.82%, MU -2.61%, SNDK -2.08%","ASML +0.11%, AVGO +0.06%, QQQ -0.08%, AAPL -0.09%, TSLA -0.10%","EOSE -0.99%, IREN -0.71%, ASTS -0.68%, MU -0.65%, INTC -0.58%"
